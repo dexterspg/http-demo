@@ -60,7 +60,7 @@ public class RawClient {
 
             // --- THE URL (Where we're sending the request) ---
             // Format: http://host:port/path
-            .uri(URI.create("http://localhost:8080/api/companies"))
+            .uri(URI.create("http://localhost:8090/api/companies"))
 
             // --- THE METHOD (What action we want) ---
             // GET    = "Give me data"
@@ -109,7 +109,7 @@ public class RawClient {
         // This is approximately what the raw HTTP looks like
         String rawHttpRequest =
             "   POST /api/companies HTTP/1.1\n" +
-            "   Host: localhost:8080\n" +
+            "   Host: localhost:8090\n" +
             "   Content-Type: application/json\n" +
             "   Accept: application/json\n" +
             "   j_username: budget_service\n" +

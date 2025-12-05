@@ -17,10 +17,10 @@ public class RawServer {
     public static void main(String[] args) throws IOException {
 
         // ============================================================
-        // STEP 1: Create a server listening on port 8080
+        // STEP 1: Create a server listening on port 8090
         // ============================================================
-        // This is like setting up a mailbox at address "localhost:8080"
-        HttpServer server = HttpServer.create(new InetSocketAddress(8080), 0);
+        // This is like setting up a mailbox at address "localhost:8090"
+        HttpServer server = HttpServer.create(new InetSocketAddress(8090), 0);
 
         // ============================================================
         // STEP 2: Define what happens when someone sends to "/api/companies"
@@ -149,8 +149,8 @@ public class RawServer {
         server.setExecutor(null); // Use default executor
         server.start();
 
-        System.out.println("Server started on http://localhost:8080");
-        System.out.println("Endpoint available: POST http://localhost:8080/api/companies");
+        System.out.println("Server started on http://localhost:8090");
+        System.out.println("Endpoint available: POST http://localhost:8090/api/companies");
         System.out.println("\nWaiting for requests... (Run RawClient.java in another terminal)\n");
     }
 }
